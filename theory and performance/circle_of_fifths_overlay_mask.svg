@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- Main Cut-Out Overlay Disc -->
+  <path d="M 400.00 420.00 L 605.06 214.94 A 290 290 0 1 1 194.94 214.94 Z" fill="#efefef" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 400.00 420.00 L 605.06 214.94 A 290 290 0 1 1 194.94 214.94 Z" fill="none" stroke="#666666" stroke-width="1" stroke-dasharray="6,4" transform="translate(0,0)"/>
+
+  <!-- Center Roman Numeral Hub -->
+  <path d="M 400.00 420.00 L 318.68 338.68 A 115 115 0 0 1 481.32 338.68 Z" fill="#ffffff" stroke="#222222" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 353.33 373.33 A 66 66 0 0 1 446.67 373.33" fill="none" stroke="#777777" stroke-width="1.2"/>
+  <line x1="400" y1="420" x2="370.24" y2="308.92" stroke="#222222" stroke-width="1.8"/>
+  <line x1="400" y1="420" x2="429.76" y2="308.92" stroke="#222222" stroke-width="1.8"/>
+
+  <!-- Roman Numeral Labels -->
+  <text x="354.50" y="341.19" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#111111" transform="rotate(-30 354.50 341.19)">IV</text><text x="377.50" y="381.03" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#333333" transform="rotate(-30 377.50 381.03)">ii</text><text x="400.00" y="329.00" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#111111" transform="rotate(0 400.00 329.00)">I</text><text x="400.00" y="375.00" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#333333" transform="rotate(0 400.00 375.00)">vi</text><text x="445.50" y="341.19" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#111111" transform="rotate(30 445.50 341.19)">V</text><text x="422.50" y="381.03" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#333333" transform="rotate(30 422.50 381.03)">iii</text>
+
+  <!-- Center Pin / Fastener Crosshair -->
+  <circle cx="400" cy="420" r="5" fill="#ffffff" stroke="#111111" stroke-width="1.8"/>
+  <circle cx="400" cy="420" r="1.5" fill="#111111"/>
+</svg>

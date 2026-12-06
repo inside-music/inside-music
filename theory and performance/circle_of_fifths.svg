@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="100%" height="100%">
+
+  <defs>
+    <style>
+      .title { font: 700 34px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111111; }
+      .maj-text { font: 700 30px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111111; }
+      .maj-text-enh { font: 700 22px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111111; }
+      .min-text { font: 600 22px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #333333; }
+      .min-text-enh { font: 600 15.5px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #333333; }
+      .arc-label { font: 700 18px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #222222; letter-spacing: 0.4px; }
+      .center-title { font: 700 19px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #111111; }
+      .center-sub { font: 500 16px "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #444444; }
+    </style>
+    <marker id="arrow-cw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#222222"/>
+    </marker>
+    <marker id="arrow-ccw" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="450" y="52" text-anchor="middle" class="title">Circle of Fifths</text>
+  <path d="M 559.39 128.33 A 354 354 0 0 1 778.22 332.39" fill="none" stroke="#222222" stroke-width="2.6" marker-end="url(#arrow-cw)"/>
+  <path id="cw-text-path" d="M 540.48 102.11 A 374 374 0 0 1 805.70 349.43" fill="none"/>
+  <text class="arc-label"><textPath href="#cw-text-path" startOffset="50%" text-anchor="middle">CLOCKWISE (5ths)</textPath></text>
+  <path d="M 340.61 128.33 A 354 354 0 0 0 121.78 332.39" fill="none" stroke="#222222" stroke-width="2.6" marker-end="url(#arrow-ccw)"/>
+  <path id="ccw-text-path" d="M 87.11 374.52 A 374 374 0 0 1 385.06 96.68" fill="none"/>
+  <text class="arc-label"><textPath href="#ccw-text-path" startOffset="50%" text-anchor="middle">COUNTERCLOCKWISE (4ths)</textPath></text>
+  <path d="M 367.18 155.90 A 320 320 0 0 1 532.82 155.90 L 508.23 247.67 A 225 225 0 0 0 391.77 247.67 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 391.77 247.67 A 225 225 0 0 1 508.23 247.67 L 484.94 334.60 A 135 135 0 0 0 415.06 334.60 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 532.82 155.90 A 320 320 0 0 1 676.27 238.73 L 609.10 305.90 A 225 225 0 0 0 508.23 247.67 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 508.23 247.67 A 225 225 0 0 1 609.10 305.90 L 545.46 369.54 A 135 135 0 0 0 484.94 334.60 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 676.27 238.73 A 320 320 0 0 1 759.10 382.18 L 667.33 406.77 A 225 225 0 0 0 609.10 305.90 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 609.10 305.90 A 225 225 0 0 1 667.33 406.77 L 580.40 430.06 A 135 135 0 0 0 545.46 369.54 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 759.10 382.18 A 320 320 0 0 1 759.10 547.82 L 667.33 523.23 A 225 225 0 0 0 667.33 406.77 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 667.33 406.77 A 225 225 0 0 1 667.33 523.23 L 580.40 499.94 A 135 135 0 0 0 580.40 430.06 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 759.10 547.82 A 320 320 0 0 1 676.27 691.27 L 609.10 624.10 A 225 225 0 0 0 667.33 523.23 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 667.33 523.23 A 225 225 0 0 1 609.10 624.10 L 545.46 560.46 A 135 135 0 0 0 580.40 499.94 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 676.27 691.27 A 320 320 0 0 1 532.82 774.10 L 508.23 682.33 A 225 225 0 0 0 609.10 624.10 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 609.10 624.10 A 225 225 0 0 1 508.23 682.33 L 484.94 595.40 A 135 135 0 0 0 545.46 560.46 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 532.82 774.10 A 320 320 0 0 1 367.18 774.10 L 391.77 682.33 A 225 225 0 0 0 508.23 682.33 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 508.23 682.33 A 225 225 0 0 1 391.77 682.33 L 415.06 595.40 A 135 135 0 0 0 484.94 595.40 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 367.18 774.10 A 320 320 0 0 1 223.73 691.27 L 290.90 624.10 A 225 225 0 0 0 391.77 682.33 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 391.77 682.33 A 225 225 0 0 1 290.90 624.10 L 354.54 560.46 A 135 135 0 0 0 415.06 595.40 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 223.73 691.27 A 320 320 0 0 1 140.90 547.82 L 232.67 523.23 A 225 225 0 0 0 290.90 624.10 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 290.90 624.10 A 225 225 0 0 1 232.67 523.23 L 319.60 499.94 A 135 135 0 0 0 354.54 560.46 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 140.90 547.82 A 320 320 0 0 1 140.90 382.18 L 232.67 406.77 A 225 225 0 0 0 232.67 523.23 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 232.67 523.23 A 225 225 0 0 1 232.67 406.77 L 319.60 430.06 A 135 135 0 0 0 319.60 499.94 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 140.90 382.18 A 320 320 0 0 1 223.73 238.73 L 290.90 305.90 A 225 225 0 0 0 232.67 406.77 Z" fill="#dcdcdc" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 232.67 406.77 A 225 225 0 0 1 290.90 305.90 L 354.54 369.54 A 135 135 0 0 0 319.60 430.06 Z" fill="#e9e9e9" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 223.73 238.73 A 320 320 0 0 1 367.18 155.90 L 391.77 247.67 A 225 225 0 0 0 290.90 305.90 Z" fill="#f3f3f3" stroke="#666666" stroke-width="1.5"/>
+  <path d="M 290.90 305.90 A 225 225 0 0 1 391.77 247.67 L 415.06 334.60 A 135 135 0 0 0 354.54 369.54 Z" fill="#fafafa" stroke="#666666" stroke-width="1.5"/>
+  <circle cx="450" cy="465" r="320" fill="none" stroke="#333333" stroke-width="2.5"/>
+  <circle cx="450" cy="465" r="225" fill="none" stroke="#444444" stroke-width="2"/>
+  <circle cx="450" cy="465" r="135" fill="#ffffff" stroke="#333333" stroke-width="2.5"/>
+  <text x="450.00" y="192.50" text-anchor="middle" dominant-baseline="central" transform="rotate(0 450.00 192.50)" class="maj-text">C</text>
+  <text x="450.00" y="285.00" text-anchor="middle" dominant-baseline="central" transform="rotate(0 450.00 285.00)" class="min-text">Am</text>
+  <text x="586.25" y="229.01" text-anchor="middle" dominant-baseline="central" transform="rotate(30 586.25 229.01)" class="maj-text">G</text>
+  <text x="540.00" y="309.12" text-anchor="middle" dominant-baseline="central" transform="rotate(30 540.00 309.12)" class="min-text">Em</text>
+  <text x="685.99" y="328.75" text-anchor="middle" dominant-baseline="central" transform="rotate(60 685.99 328.75)" class="maj-text">D</text>
+  <text x="605.88" y="375.00" text-anchor="middle" dominant-baseline="central" transform="rotate(60 605.88 375.00)" class="min-text">Bm</text>
+  <text x="722.50" y="465.00" text-anchor="middle" dominant-baseline="central" transform="rotate(90 722.50 465.00)" class="maj-text">A</text>
+  <text x="630.00" y="465.00" text-anchor="middle" dominant-baseline="central" transform="rotate(90 630.00 465.00)" class="min-text">F♯m</text>
+  <text x="685.99" y="601.25" text-anchor="middle" dominant-baseline="central" transform="rotate(120 685.99 601.25)" class="maj-text">E</text>
+  <text x="605.88" y="555.00" text-anchor="middle" dominant-baseline="central" transform="rotate(120 605.88 555.00)" class="min-text">C♯m</text>
+  <text x="586.25" y="700.99" text-anchor="middle" dominant-baseline="central" transform="rotate(150 586.25 700.99)" class="maj-text-enh">B / C♭</text>
+  <text x="540.00" y="620.88" text-anchor="middle" dominant-baseline="central" transform="rotate(150 540.00 620.88)" class="min-text-enh">G♯m / A♭m</text>
+  <text x="450.00" y="737.50" text-anchor="middle" dominant-baseline="central" transform="rotate(180 450.00 737.50)" class="maj-text-enh">F♯ / G♭</text>
+  <text x="450.00" y="645.00" text-anchor="middle" dominant-baseline="central" transform="rotate(180 450.00 645.00)" class="min-text-enh">D♯m / E♭m</text>
+  <text x="313.75" y="700.99" text-anchor="middle" dominant-baseline="central" transform="rotate(210 313.75 700.99)" class="maj-text-enh">D♭ / C♯</text>
+  <text x="360.00" y="620.88" text-anchor="middle" dominant-baseline="central" transform="rotate(210 360.00 620.88)" class="min-text-enh">B♭m / A♯m</text>
+  <text x="214.01" y="601.25" text-anchor="middle" dominant-baseline="central" transform="rotate(240 214.01 601.25)" class="maj-text">A♭</text>
+  <text x="294.12" y="555.00" text-anchor="middle" dominant-baseline="central" transform="rotate(240 294.12 555.00)" class="min-text">Fm</text>
+  <text x="177.50" y="465.00" text-anchor="middle" dominant-baseline="central" transform="rotate(270 177.50 465.00)" class="maj-text">E♭</text>
+  <text x="270.00" y="465.00" text-anchor="middle" dominant-baseline="central" transform="rotate(270 270.00 465.00)" class="min-text">Cm</text>
+  <text x="214.01" y="328.75" text-anchor="middle" dominant-baseline="central" transform="rotate(300 214.01 328.75)" class="maj-text">B♭</text>
+  <text x="294.12" y="375.00" text-anchor="middle" dominant-baseline="central" transform="rotate(300 294.12 375.00)" class="min-text">Gm</text>
+  <text x="313.75" y="229.01" text-anchor="middle" dominant-baseline="central" transform="rotate(330 313.75 229.01)" class="maj-text">F</text>
+  <text x="360.00" y="309.12" text-anchor="middle" dominant-baseline="central" transform="rotate(330 360.00 309.12)" class="min-text">Dm</text>
+  <text x="450" y="443" text-anchor="middle" class="center-title">Outer Ring</text>
+  <text x="450" y="463" text-anchor="middle" class="center-sub">Major Keys</text>
+  <line x1="402" y1="475" x2="498" y2="475" stroke="#bbbbbb" stroke-width="1.5"/>
+  <text x="450" y="496" text-anchor="middle" class="center-title">Inner Ring</text>
+  <text x="450" y="516" text-anchor="middle" class="center-sub">Relative Minors</text>
+</svg>
